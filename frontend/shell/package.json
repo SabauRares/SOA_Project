@@ -1,0 +1,9 @@
+{
+  "name": "frontend-shell",
+  "version": "1.0.0",
+  "description": "Micro Frontend Shell Application",
+  "scripts": {
+    "build": "echo 'Static files - no build needed'"
+  }
+}
+

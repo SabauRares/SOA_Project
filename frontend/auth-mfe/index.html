@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Auth MFE</title>
+</head>
+<body>
+    <script>
+        // Auth Micro Frontend Module
+        window.AuthMFE = {
+            name: 'auth-mfe',
+            version: '1.0.0',
+            
+            mount: function(container) {
+                container.innerHTML = '<div>Auth Module Loaded</div>';
+            },
+            
+            unmount: function(container) {
+                container.innerHTML = '';
+            }
+        };
+        
+        // Dispatch ready event
+        window.dispatchEvent(new CustomEvent('mfe:loaded', { detail: window.AuthMFE }));
+    </script>
+</body>
+</html>
+

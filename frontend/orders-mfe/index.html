@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Orders MFE</title>
+</head>
+<body>
+    <script>
+        // Orders Micro Frontend Module
+        window.OrdersMFE = {
+            name: 'orders-mfe',
+            version: '1.0.0',
+            
+            mount: function(container) {
+                container.innerHTML = '<div>Orders Module Loaded</div>';
+            },
+            
+            unmount: function(container) {
+                container.innerHTML = '';
+            }
+        };
+        
+        window.dispatchEvent(new CustomEvent('mfe:loaded', { detail: window.OrdersMFE }));
+    </script>
+</body>
+</html>
+
